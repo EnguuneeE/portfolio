@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mogusengine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="Main">
+        <h1>Hello, I'm mogusengine.</h1>
+        <p class="subtitle">Welcome to my space</p>
+    </div>
+
+  
+    <div class="tab-navigation">
+        <button class="tab-btn active" onclick="switchTab(event, 'log-section')">About me</button>
+        <button class="tab-btn" onclick="switchTab(event, 'projects-section')">My Projects</button>
+    </div>
+
+   
+    <div id="log-section" class="tab-content active">
+        <div class="Aboutme">
+            <h2>About Me & Log</h2>
+            <div class="log-card">
+                <p>I like just tech related things in general. They really interest me.</p>
+                <p>Recently I have been doing some things like connecting LLM's to my locally hosted mc server and trying to learn C. Bortescape and gdpchat was over a year ago.</p>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="projects-section" class="tab-content">
+        <div class="Aboutprojs">
+            <h2>About some of my Projects</h2>
+
+           
+            <div class="abtmething proj-bortescape">
+                <h3>bortescape</h3>
+                <div class="project-images">
+                    <div class="image-track">
+                        <img src="screenshots/bortescape1.png" alt="bortescape screen 1">
+                        <img src="screenshots/bortescape2.png" alt="bortescape screen 2">
+                    </div>
+                </div>
+                <p>A web game made using JavaScript and, node.js deployed live thru Render.</p>
+                <a href="https://github.com/EnguuneeE/bortescape" target="_blank" rel="noopener noreferrer" class="btn">Take a look</a>
+            </div>
+
+            <div class="abtmething proj-gdpchat">
+                <h3>gdpchat</h3>
+                <div class="project-images">
+                    <div class="image-track">
+                        <img src="screenshots/gdpchat1.png" alt="gdpchat screen 1">
+                        <img src="screenshots/gdpchat2.png" alt="gdpchat screen 2">
+                    </div>
+                </div>
+                <p>A live chatting room thing made using the same method as bortescape.</p>
+                <a href="https://github.com/EnguuneeE/gdpchat" target="_blank" rel="noopener noreferrer" class="btn">Take a look</a>
+            </div>
+
+            <div class="abtmething proj-minecraft">
+                <h3>Minecraft AI Agent</h3>
+                <div class="project-images">
+                    <div class="image-track">
+                        <img src="screenshots/minecraft1.png" alt="Minecraft screen 1">
+                    </div>
+                </div>
+                <p>I made this ai agent join my locally hosted minecraft server using the open source project called Mindcraft.</p>
+                <a href="https://github.com/mindcraft-bots/mindcraft" target="_blank" rel="noopener noreferrer" class="btn">Take a look</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(event, tabId) {
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => content.classList.remove('active'));
+
+            const buttons = document.querySelectorAll('.tab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            document.getElementById(tabId).classList.add('active');
+            event.currentTarget.classList.add('active');
+        }
+    </script>
+</body>
+</html>
